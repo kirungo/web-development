@@ -161,3 +161,6 @@ vite.config.ts.timestamp-*
 
 # Qlty
 .qlty/
+
+# Git hooks
+.githooks/
