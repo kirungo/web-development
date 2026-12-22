@@ -164,3 +164,6 @@ vite.config.ts.timestamp-*
 
 # Git hooks
 .githooks/
+
+# Local commit message generator
+scripts/generate-commit-message
